@@ -1,0 +1,6 @@
+'wins', (0, 5)
+'losses', (512, 5)
+'ties', (1024, 5)
+'players', (1536, 5)
+'game_history', (2048, 5)
+'total_games', (2560, 5)
